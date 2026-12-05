@@ -94,49 +94,6 @@ Specialized in building scalable architectures with cloud technologies, automati
 ---
 
 
-## <div align="center"> 🌍 **LANGUAGES & PROFICIENCY** </div>
-
-<div align="center">
-
-### 🇧🇷 **Portuguese**
-![Proficiency](https://img.shields.io/badge/Native_Speaker-100%25-green?style=for-the-badge)
-
-**Fluência:** Nativa | **Escrita:** Profissional | **Leitura:** Fluente
-
----
-
-### 🇬🇧 **English** 
-![Proficiency](https://img.shields.io/badge/Advanced_Intermediate-80%25-blue?style=for-the-badge)
-
-**Fluência:** Conversação | **Escrita:** Técnica | **Leitura:** Fluente | **Experiência:** 7+ anos
-
----
-
-### 🇪🇸 **Spanish**
-![Proficiency](https://img.shields.io/badge/Basic-40%25-orange?style=for-the-badge)
-
-**Fluência:** Básica | **Escrita:** Elementar | **Leitura:** Intermediária
-
-</div>
-
----
-
-## <div align="center"> 📈 **GITHUB ACTIVITY** </div>
-
-<div align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=deamon09&theme=react-dark&hide_border=true&area=true)
-
-</div>
-
-
----
-
-<div align="center">
-
-### ⭐ **If my work resonates with you, consider leaving a star!**
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=deamon09.deamon09&left_color=0077B5&right_color=FF6B6B)
 
 **© 2026 by Rhyan Cross**
 
